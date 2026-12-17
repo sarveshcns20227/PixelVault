@@ -3,6 +3,9 @@
 PixelVault is a local desktop application that demonstrates reversible image pixel
 manipulation combined with authenticated encryption.
 
+## 🖥️ Application Preview
+
+![PixelVault Main Interface](screenshots/pixelvault-main.png)
 ## Features
 - Select PNG, JPG, JPEG, BMP, and TIFF images.
 - Reversible RGB inversion (255 - channel value).
