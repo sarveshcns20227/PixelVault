@@ -1,0 +1,27 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+venv/
+.env
+
+# PyInstaller
+build/
+dist/
+*.spec
+
+# PixelVault user data
+pixelvault_history.json
+*.pixenc
+*.sha256
+
+# IDE
+.vscode/
+.idea/
+
+# Operating system
+Thumbs.db
+.DS_Store
